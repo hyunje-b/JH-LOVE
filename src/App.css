@@ -74,10 +74,16 @@ body {
 .final-page p, .final-page h1 {
   font-size: 1.8rem;
   opacity: 0;
-  color: rgb(0, 0, 0);
   transform: translateY(20px);
   transition: all 1s ease;
   margin: 30px 0;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+
+  /* ✨ 배경 추가 */
+  background: rgba(216, 216, 216, 0.5); /* 검정 반투명 배경 */
+  padding: 12px 20px;
+  border-radius: 10px;
+  display: inline-block;
 }
 .final-page .visible {
   opacity: 1;
@@ -85,9 +91,10 @@ body {
 }
 .final-page .highlight {
   font-size: 2.5rem;
-  color: rgb(228, 93, 161);
+  color: #ffebee; /* 은은한 핑크-화이트 톤 */
   font-weight: bold;
   margin-top: 50px;
+  background: rgba(255, 20, 147, 0.6); /* 핫핑크 반투명 */
 }
 
 /* 애니메이션 */
